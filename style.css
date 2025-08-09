@@ -1,0 +1,30 @@
+
+.keys {
+  justify-content: start;
+  display: flex;
+  flex: 1;
+  min-height: -10vh;
+  align-items: center;
+  justify-content: center;
+  margin-top: -900px;
+}
+.key {
+  border: .4rem solid black;
+  border-radius: .5rem;
+  margin: 1rem;
+  font-size: 1.5rem;
+  padding: 1rem .5rem;
+  transition: all .08s ease;
+  height: 8rem;
+  width: 9rem;
+  text-align: center;
+  color: white;
+  background: rgba(0,0,0,0.4);
+  text-shadow: 0 0 .5rem black;
+}
+.key h1{
+   margin-bottom: 0px;
+}
+.key span{
+    color: rgb(255, 238, 0);
+}
